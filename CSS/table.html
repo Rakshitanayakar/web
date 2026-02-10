@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Application Form</title>
+</head>
+<body>
+
+<h2 align="center">Application Form</h2>
+
+<form>
+<table align="center" cellpadding="10">
+
+<tr>
+    <td>First Name:</td>
+    <td><input type="text" name="fname"></td>
+
+    <td>Last Name:</td>
+    <td><input type="text" name="lname"></td>
+</tr>
+
+<tr>
+    <td>Date of Birth:</td>
+    <td><input type="date" name="dob"></td>
+
+    <td>Age:</td>
+    <td><input type="number" name="age"></td>
+</tr>
+
+<tr>
+    <td>Gender:</td>
+    <td>
+        <select name="gender">
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select>
+    </td>
+
+    <td>Email Address:</td>
+    <td><input type="email" name="email"></td>
+</tr>
+
+<tr>
+    <td colspan="4">
+        Positions Available:
+        <input type="radio" name="position"> Junior Developer
+        <input type="radio" name="position"> Mid-level Developer
+        <input type="radio" name="position"> Senior Developer
+    </td>
+</tr>
+
+<tr>
+    <td colspan="4">
+        Programming Languages:
+        <input type="checkbox"> Java
+        <input type="checkbox"> JavaScript
+        <input type="checkbox"> Python
+    </td>
+</tr>
+
+<tr>
+    <td>Password:</td>
+    <td><input type="password"></td>
+
+    <td>Confirm Password:</td>
+    <td><input type="password"></td>
+</tr>
+
+<tr>
+    <td colspan="4" align="center">
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+    </td>
+</tr>
+
+</table>
+</form>
+
+</body>
+</html>

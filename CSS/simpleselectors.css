@@ -1,0 +1,45 @@
+/* class selector */
+.test{
+    color: tomato;
+    background-color: aliceblue;
+    font-size: 20px;
+}
+
+.test3{
+    font-size: 32px;
+}
+test4{
+    font-family: monospace;
+}
+
+/* group selectors */
+p,a,h4,span,#artblock{
+    color: red;
+    background-color: yellow;
+}
+
+/* span{
+    color: red;
+    background-color: yellow;
+}
+
+a{
+    color: red;
+    background-color: yellow;
+}
+
+h4{
+    color: red;
+    background-color: yellow;
+}
+
+article{
+    color: red;
+    background-color: yellow;
+} */
+
+/* universal selector */
+*{
+    background-color: aqua;
+    color: orangered;
+}
